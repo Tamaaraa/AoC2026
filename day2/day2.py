@@ -5,7 +5,7 @@ values = {'r': 0, 'o': 1, 'y': 2, 'g': 3, 'b': 4, 'v': 5}
 prev_number = 0
 sum = 0
 
-with open("day2/day2input", "r") as f:
+with open("day2/day2input.txt", "r") as f:
     input = f.readlines()
 
 for character in input[0].strip():

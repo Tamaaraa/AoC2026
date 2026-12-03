@@ -1,4 +1,4 @@
-with open("day1/day1input", "r") as f:
+with open("day1/day1input.txt", "r") as f:
     lines = f.readlines()
 
 value_counts = {}
