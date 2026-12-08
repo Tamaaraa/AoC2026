@@ -21,13 +21,14 @@ def solve(seed, start, length):
 p2_start = password_start + 100000000000000
 
 index = 0
-step = 1
+step = 0
 while index < p2_start:
-    index += step
     step += 1
+    index += step
+    
 
-offset = index - p2_start
+offset = index+len(seed) - p2_start - password_length
 
 
-print(solve(seed, password_start-1, password_length))
-print(solve(seed, step + offset + password_length, password_length)[::-1])
+print(solve(seed, password_start - 1, password_length))
+print(solve(seed, step + offset, password_length)[::-1])
